@@ -1,0 +1,42 @@
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+
+.dots{
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.dropdown-content{
+    position: absolute;
+    top: 30px;
+    right: 0;
+    z-index: 100;
+    min-width: 90px;
+}
+
+.dropdown-content p{
+    background: white;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.15);
+}
+
+.dropdown-content p:hover{
+    background: #f5f5f5;
+}
+
+.commentInput{
+    border:none;
+    outline:none;
+    width:100%;
+    padding:.5rem .7rem;
+    font-size:14px;
+}
+
+.commentInput::placeholder{
+    color:gray;
+}

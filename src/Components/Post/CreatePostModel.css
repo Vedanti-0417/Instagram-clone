@@ -1,0 +1,62 @@
+/* Drag and Drop Container block styling configurations */
+.drag-drop {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #262626;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+
+/* Paragraph structures embedded inside drag frames */
+.drag-drop p {
+  margin: 1rem 0;
+}
+
+/* Interactive upload utility label links mimicking action cards */
+.custom-file-upload {
+  padding: .4rem 1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #0095f6;
+  border: 1px solid #0095f6;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.custom-file-upload:hover {
+  background-color: #1877f2;
+  border-color: #1877f2;
+}
+
+/* Hide standard system file choices inputs cleanly */
+input[type="file"],
+.fileInput {
+  display: none !important;
+}
+
+/* Caption formatting text block boundaries configuration rules */
+.captionInput {
+  width: 100%;
+  margin-top: 5px;
+  outline: none;
+  resize: none;
+  font-size: small;
+  border: none;
+}
+
+/* Location container overrides formatting classes definition rules */
+.locationInput {
+  border: none;
+  outline: none;
+  width: 90%;
+  font-size: 14px;
+  padding: 6px 0;
+}
